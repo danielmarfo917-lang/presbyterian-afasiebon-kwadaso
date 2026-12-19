@@ -2099,8 +2099,8 @@ if (chatMediaInput) {
 
     if (file.size > maxSize) {
       status.textContent = file.type === "video/mp4"
-        ? "Videos must be 10 MB or smaller."
-        : "Photos must be 5 MB or smaller.";
+        ? "Videos must be 100 MB or smaller."
+        : "Photos must be 50 MB or smaller.";
       chatMediaInput.value = "";
       return;
     }
